@@ -7,11 +7,6 @@ Debugging
 
  
 
-The URL to the repository: https://www.assembla.com/spaces/chrownandanchor/git/source
-	
-Directories; 	src    :   codes for the program.
-		docs :   User Acceptance Test document.
-		tests :  Unit tests demonstrating each bug.	
 
 
 Bug 1: Game does not pay out at correct level. 
